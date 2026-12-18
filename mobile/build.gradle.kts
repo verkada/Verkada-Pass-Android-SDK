@@ -8,7 +8,7 @@ plugins {
 android {
     namespace = "com.verkada.pass.client.mobile"
     compileSdk {
-        version = release(36)
+        version = release(37)
     }
 
     defaultConfig {
